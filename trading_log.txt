@@ -1,0 +1,57 @@
+P2P Energy Trading Simulation - Parklands, Cape Town - 2025-10-29 14:33:52
+t=0: Scaled to 24 participants, factor x2
+t=0, r=0: Try ExtraProsumer_18->Charlie 10.78 kWh @ R2.74/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_18->ExtraConsumer_5 8.67 kWh @ R2.78/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_6->ExtraConsumer_5 0.53 kWh @ R2.67/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_6->Dana 11.25 kWh @ R2.81/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_6->ExtraConsumer_1 9.18 kWh @ R2.85/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_6->ExtraConsumer_3 9.46 kWh @ R2.84/kWh (Transaction valid)
+t=0, r=0: Try ExtraProsumer_6->ExtraConsumer_7 3.50 kWh @ R2.77/kWh (Transaction valid)
+t=0, r=0: Try Bob->ExtraConsumer_7 7.69 kWh @ R2.55/kWh (Transaction valid)
+t=0, r=0: Try Bob->ExtraConsumer_9 11.06 kWh @ R2.58/kWh (Transaction valid)
+t=0, r=0: Try Bob->ExtraConsumer_19 11.34 kWh @ R2.51/kWh (Transaction valid)
+t=0, r=1: Try ExtraProsumer_10->ExtraConsumer_17 6.54 kWh @ R2.03/kWh (Transaction valid)
+t=0: HOUR_DONE trades=11, energy=89.98 kWh, rev=R239.26, savings=R30.70
+t=1, r=0: Try ExtraProsumer_18->Charlie 6.45 kWh @ R2.76/kWh (Transaction valid)
+t=1, r=0: Try ExtraProsumer_18->Dana 9.38 kWh @ R2.79/kWh (Transaction valid)
+t=1, r=0: Try ExtraProsumer_18->ExtraConsumer_1 7.98 kWh @ R2.85/kWh (Transaction valid)
+t=1, r=0: Try ExtraProsumer_4->ExtraConsumer_1 2.06 kWh @ R2.76/kWh (Transaction valid)
+t=1, r=0: Try ExtraProsumer_4->ExtraConsumer_3 11.88 kWh @ R2.84/kWh (Transaction valid)
+t=1, r=0: Try ExtraProsumer_4->ExtraConsumer_5 6.68 kWh @ R2.90/kWh (Transaction valid)
+t=1, r=1: Try ExtraProsumer_10->ExtraConsumer_7 11.75 kWh @ R2.45/kWh (Transaction valid)
+t=1, r=1: Try ExtraProsumer_10->ExtraConsumer_9 6.46 kWh @ R2.49/kWh (Transaction valid)
+t=1: HOUR_DONE trades=8, energy=62.64 kWh, rev=R170.32, savings=R17.60
+t=2, r=0: Try ExtraProsumer_16->Charlie 6.32 kWh @ R2.82/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_16->Dana 9.35 kWh @ R2.87/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_16->ExtraConsumer_3 5.34 kWh @ R2.86/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_18->ExtraConsumer_3 4.09 kWh @ R2.69/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_18->ExtraConsumer_5 10.93 kWh @ R2.82/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_18->ExtraConsumer_1 6.18 kWh @ R2.88/kWh (Transaction valid)
+t=2, r=0: Try ExtraProsumer_8->ExtraConsumer_1 3.37 kWh @ R2.68/kWh (Transaction valid)
+t=2: HOUR_DONE trades=7, energy=45.58 kWh, rev=R128.64, savings=R8.10
+t=3, r=0: Try Bob->Charlie 6.17 kWh @ R2.78/kWh (Transaction valid)
+t=3, r=0: Try Bob->Dana 11.34 kWh @ R2.83/kWh (Transaction valid)
+t=3, r=1: Try ExtraProsumer_6->ExtraConsumer_5 10.65 kWh @ R2.68/kWh (Transaction valid)
+t=3: HOUR_DONE trades=3, energy=28.15 kWh, rev=R77.70, savings=R6.76
+t=4, r=0: Try ExtraProsumer_8->Charlie 8.41 kWh @ R2.77/kWh (Transaction valid)
+t=4, r=1: Try ExtraProsumer_10->Dana 7.20 kWh @ R2.73/kWh (Transaction valid)
+t=4: HOUR_DONE trades=2, energy=15.61 kWh, rev=R42.98, savings=R3.85
+t=5: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=6: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=7: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=8: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=9: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=10: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=11: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=12: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=13: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=14: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=15: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=16: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=17: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=18: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=19: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=20: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=21: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=22: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
+t=23: HOUR_DONE trades=0, energy=0.00 kWh, rev=R0.00, savings=R0.00
